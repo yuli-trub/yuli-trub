@@ -8,7 +8,7 @@
 ### 🚀 Чем я занималась в последнее время:
 - 🧩 Работала над продакшен-фронтендом в кросс-функциональной команде  
 - 🎓 Руководила веб-проектом для реального заказчика в рамках магистратуры в **UCL**  
-- 🤖 Разработала самостоятельно систему поиска знаний с мультимодальными данными в коллаборации с **Microsoft** — проект [опубликован в их блоге](https://techcommunity.microsoft.com/t5/educator-developer-blog/enhancing-retrieval-augmented-generation-with-a-multimodal/ba-p/3959111)
+- 🤖 Разработала самостоятельно систему поиска знаний с мультимодальными данными в коллаборации с **Microsoft** — проект [опубликован в их блоге](https://techcommunity.microsoft.com/blog/educatordeveloperblog/enhancing-retrieval-augmented-generation-with-a-multimodal-knowledge-extraction-/4241375)
 
 ### 🌱 Сейчас изучаю:
 - Углубляю знания в **TypeScript** и лучших практиках фронтенда  
@@ -29,7 +29,7 @@ I'm a **full-stack developer** with a strong focus on **frontend**. I love build
 ### 🚀 What I've been up to recently:
 - 🧩 Worked on a production frontend as part of a cross-functional team  
 - 🎓 Led a real-client web project during my master's at **UCL**  
-- 🤖 Built a solo **AI retrieval system** in collaboration with **Microsoft**, now [featured on their developer blog](https://techcommunity.microsoft.com/t5/educator-developer-blog/enhancing-retrieval-augmented-generation-with-a-multimodal/ba-p/3959111)
+- 🤖 Built a solo **AI retrieval system** in collaboration with **Microsoft**, now [featured on their developer blog](https://techcommunity.microsoft.com/blog/educatordeveloperblog/enhancing-retrieval-augmented-generation-with-a-multimodal-knowledge-extraction-/4241375)
 
 ### 🌱 Currently learning:
 - Deepening my knowledge of **TypeScript** and frontend best practices  

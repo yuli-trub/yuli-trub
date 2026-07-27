@@ -3,8 +3,6 @@
 **Full-stack engineer and designer.** I take complex, legacy-heavy products and make
 them clean, fast and maintainable — front-end, back-end, and the UI design in between.
 
-🔗 **Portfolio: [yuli-trub.github.io](https://yuli-trub.github.io/)**
-
 ### What I'm working on
 
 - **Sole engineer** on a large enterprise platform for utility-tariff regulation —
@@ -46,6 +44,5 @@ the architecture and code in a call.
 
 - **Email:** yulitrub@gmail.com
 - **Telegram:** [@yulitrub](https://t.me/yulitrub)
-- **Portfolio & CV:** [yuli-trub.github.io](https://yuli-trub.github.io/)
 
 Open to full-time roles and freelance projects — remote or relocation.

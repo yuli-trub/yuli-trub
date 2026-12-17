@@ -1,6 +1,6 @@
 # Yulia Trubacheva
 
-Full-stack developer — React / TypeScript, Python / Django, PostgreSQL.
+Full-stack developer — React / TypeScript, Python / Django, PostgreSQL.  
 Belgrade, Serbia · open to relocation to the Netherlands and the Nordics.
 
 Most of my work is taking over legacy or unfinished systems and making them work
@@ -27,8 +27,8 @@ and trade-offs in an interview.
   [Microsoft Educator Developer Blog](https://techcommunity.microsoft.com/blog/educatordeveloperblog/enhancing-retrieval-augmented-generation-with-a-multimodal-knowledge-extraction-/4241375)
 - [GitHub Search](https://github.com/yuli-trub/github_search) — React, TypeScript,
   Redux Toolkit, debounced search and infinite scroll
-- [Business Garden](https://github.com/yuli-trub/business-garden) — live multilingual
-  client site with Telegram lead capture
+- [Business Garden](https://github.com/yuli-trub/business-garden) — live client site
+  with Telegram lead capture
 
 ### Background
 

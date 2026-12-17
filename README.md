@@ -29,6 +29,8 @@ and trade-offs in an interview.
   Redux Toolkit, debounced search and infinite scroll
 - [Business Garden](https://github.com/yuli-trub/business-garden) — live client site
   with Telegram lead capture
+- [Malyshev Sport](https://github.com/yuli-trub/malyshev-sport) — live one-page site for a
+  coach: hand-written HTML/CSS/JS, PHP booking form
 
 ### Background
 
